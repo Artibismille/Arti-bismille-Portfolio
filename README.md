@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Arti Bismille Portfolio
 
 Live site: https://artibismille.github.io
@@ -15,3 +16,7 @@ Live site: https://artibismille.github.io
 - Photo: replace images/profile.jpg with a square picture, same name.
 - New project: copy one `<div class="card insta">...</div>` block inside the projects section, then change the image, title, text and link.
 - New certificate: copy one certificate card and change the image path and details.
+=======
+# Arti-bismille-Portfolio
+Personal portfolio of Arti Bismille, a software developer: skills, internships, projects and certifications.
+>>>>>>> e6a2889aa4ce38f460f524195b694e8beec6f0b9
